@@ -1,24 +1,67 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+<div align="center">
 
-## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,40:14B8A6,100:F59E0B&text=Emily%20Yin&fontAlignY=38&fontColor=ffffff&fontSize=52&desc=CS%20Student%20%7C%20Builder%20%7C%20MLH%20Community&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+# Emily Yin
 
-## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+### Building practical, high-energy projects at the intersection of software, community, and hackathons
 
-## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+[![GitHub](https://img.shields.io/badge/GitHub-yemily17-181717?style=for-the-badge&logo=github)](https://github.com/yemily17)
+[![MLH](https://img.shields.io/badge/MLH-Member-blue?style=for-the-badge)](https://mlh.io/)
+[![MLH Coaches](https://img.shields.io/badge/MLH-Team%20Coaches-0A66C2?style=for-the-badge)](https://mlh.io/)
+[![Location](https://img.shields.io/badge/Location-US-2E7D32?style=for-the-badge)](#)
+[![Timezone](https://img.shields.io/badge/Timezone-America%2FNew__York-BD7B00?style=for-the-badge)](#)
+
+</div>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yemily17&show_icons=true&rank_icon=github&hide_border=true&title_color=0F172A&icon_color=0EA5E9&text_color=334155&bg_color=ffffff" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemily17&layout=compact&hide_border=true&title_color=0F172A&text_color=334155&bg_color=ffffff" alt="Top languages" />
+
+</div>
+
+## About Me
+
+I am Emily, a Computer Science student at Columbia University, focused on shipping useful software and leveling up through hackathon-driven collaboration.
+
+- Name: Emily Yin
+- Education: Columbia University in the City of New York (Computer Science)
+- Status: Current student
+- Country of residence: US
+- Time zone: America/New_York
+- GitHub: https://github.com/yemily17
+- MLH: Active profile and community participation
+
+## Snapshot (via MCP)
+
+This profile was personalized using live metadata from:
+
+- MyMLH MCP: identity, education, residence, and timezone
+- GitHub MCP: repo tags/PR signals and team memberships
+
+Current MCP-backed highlights:
+
+- MLH organization team: Coaches
+- Repository tags in this profile repo: none yet
+- Pull requests in this profile repo: none yet
+
+## What I Care About
+
+- Turning ideas into demos quickly
+- Building clean, understandable developer experiences
+- Learning in public through hackathons and community work
+
+## Current Focus
+
+- Crafting polished GitHub profile storytelling
+- Expanding project depth across AI + full-stack workflows
+- Contributing to MLH community initiatives
+
+## Connect
+
+- GitHub: https://github.com/yemily17
+- MLH Events: https://mlh.io/events
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
